@@ -1,1 +1,1 @@
-Версія з main
+Версія після merge: main + newbranch
